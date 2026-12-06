@@ -1,5 +1,5 @@
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shivam%20Chauhan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Web%20Developer%20|%20Game%20Developer%20|%20Tech%20Enthusiast&descAlignY=52&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shivam%20Chauhan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Web%20Developer%20|%20Game%20Developer%20|%20Tech%20Enthusiast&descAlignY=52&descSize=18" alt="Header banner"/>
 
 <!-- Typing SVG -->
 <p align="center">
@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/github/followers/shiv0-6?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers">
   </a>
   <a href="https://github.com/shiv0-6">
-    <img src="https://img.shields.io/github/stars/shiv0-6?label=Stars&style=for-the-badge&color=yellow" alt="GitHub Stars">
+    <img src="https://img.shields.io/github/stars/shiv0-6/shiv0-6?label=Stars&style=for-the-badge&color=yellow" alt="GitHub Stars">
   </a>
 </p>
 
@@ -29,7 +29,7 @@
 
 ```javascript
 const shivam = {
-    pronouns: "He" | "Him",
+    pronouns: ["He", "Him"],
     location: "India 🇮🇳",
     currentFocus: "Software Engineer & Game Developer",
     education: "GL Bajaj Institute of Technology",
@@ -55,7 +55,7 @@ const shivam = {
 <summary><b>🎨 Frontend</b></summary>
 <br>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind" alt="Frontend skills" />
 </p>
 </details>
 
@@ -172,7 +172,7 @@ const shivam = {
   <a href="https://linkedin.com/in/shivam2306" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.leetcode.com/shiv06" target="_blank">
+  <a href="https://leetcode.com/u/shiv06" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode"/>
   </a>
   <a href="mailto:chauhanshivam990@gmail.com" target="_blank">
